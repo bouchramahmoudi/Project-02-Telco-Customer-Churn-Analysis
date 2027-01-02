@@ -1,0 +1,8 @@
+{
+    "model": "Logistic Regression",
+    "threshold": 0.627498,
+    "target": "Churn",
+    "positive_class": 1,
+    "negative_class": 0,
+    "random_state": 42
+}
